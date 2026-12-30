@@ -10,10 +10,10 @@
 </a>
 
 <p align="center" dir="rtl">
-  <a href="https://www.linkedin.com/in/turki-alharbi-7a825620a"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-night-ar.svg"><img src="assets/link-linkedin-day-ar.svg" width="150" height="42" alt="LinkedIn"></picture></a>
-  <a href="mailto:hello@turkifayez.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-night-ar.svg"><img src="assets/link-email-day-ar.svg" width="150" height="42" alt="البريد"></picture></a>
-  <a href="https://turkifayez.com/Turki-Alharbi-CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-cv-night-ar.svg"><img src="assets/link-cv-day-ar.svg" width="150" height="42" alt="السيرة الذاتية"></picture></a>
-  <a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-english-night-ar.svg"><img src="assets/link-english-day-ar.svg" width="150" height="42" alt="English"></picture></a>
+  <a href="https://www.linkedin.com/in/turki-alharbi-7a825620a"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-night-ar.svg"><img src="assets/link-linkedin-day-ar.svg" width="136" height="42" alt="LinkedIn"></picture></a>
+  <a href="mailto:hello@turkifayez.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-night-ar.svg"><img src="assets/link-email-day-ar.svg" width="136" height="42" alt="البريد"></picture></a>
+  <a href="https://turkifayez.com/Turki-Alharbi-CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-cv-night-ar.svg"><img src="assets/link-cv-day-ar.svg" width="136" height="42" alt="السيرة الذاتية"></picture></a>
+  <a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-english-night-ar.svg"><img src="assets/link-english-day-ar.svg" width="136" height="42" alt="English"></picture></a>
 </p>
 
 ### أهلًا، أنا تركي.

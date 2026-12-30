@@ -8,10 +8,10 @@
 </a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/turki-alharbi-7a825620a"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-night-en.svg"><img src="assets/link-linkedin-day-en.svg" width="150" height="42" alt="LinkedIn"></picture></a>
-  <a href="mailto:hello@turkifayez.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-night-en.svg"><img src="assets/link-email-day-en.svg" width="150" height="42" alt="Email"></picture></a>
-  <a href="https://turkifayez.com/Turki-Alharbi-CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-cv-night-en.svg"><img src="assets/link-cv-day-en.svg" width="150" height="42" alt="Download CV"></picture></a>
-  <a href="README.ar.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-arabic-night-en.svg"><img src="assets/link-arabic-day-en.svg" width="150" height="42" alt="العربية"></picture></a>
+  <a href="https://www.linkedin.com/in/turki-alharbi-7a825620a"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-night-en.svg"><img src="assets/link-linkedin-day-en.svg" width="136" height="42" alt="LinkedIn"></picture></a>
+  <a href="mailto:hello@turkifayez.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-night-en.svg"><img src="assets/link-email-day-en.svg" width="136" height="42" alt="Email"></picture></a>
+  <a href="https://turkifayez.com/Turki-Alharbi-CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-cv-night-en.svg"><img src="assets/link-cv-day-en.svg" width="136" height="42" alt="Download CV"></picture></a>
+  <a href="README.ar.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-arabic-night-en.svg"><img src="assets/link-arabic-day-en.svg" width="136" height="42" alt="العربية"></picture></a>
 </p>
 
 ### Hi, I'm Turki.
