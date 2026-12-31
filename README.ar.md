@@ -5,7 +5,7 @@
     <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/palm-wide-night-ar.svg">
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/palm-phone-night-ar.svg">
     <source media="(max-width: 600px)" srcset="assets/palm-phone-day-ar.svg">
-    <img src="assets/palm-wide-day-ar.svg" width="100%" alt="نخلة، في نهاية كل سعفة اسم: أرجّح، هذه النخلة، كيف أبني، أدواتي، الذكاء الاصطناعي، الأتمتة، لنتواصل. وتحتها: تركي فايز، مهتم بالذكاء الاصطناعي والتقنية. وتفتح turkifayez.com.">
+    <img src="assets/palm-wide-day-ar.svg" width="100%" alt="نخلة، في نهاية كل سعفة اسم: أرجّح، هذه النخلة، كيف أبني، أدواتي، الذكاء الاصطناعي، الأتمتة، لنتواصل. وتحتها: تركي فايز، بين الأعمال والذكاء الاصطناعي. وتفتح turkifayez.com.">
   </picture>
 </a>
 

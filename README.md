@@ -3,7 +3,7 @@
     <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/palm-wide-night-en.svg">
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/palm-phone-night-en.svg">
     <source media="(max-width: 600px)" srcset="assets/palm-phone-day-en.svg">
-    <img src="assets/palm-wide-day-en.svg" width="100%" alt="A palm. Each of its fronds ends at a name: ARJAH, This Palm, How I Build, My Tools, AI, Automation, Say Hi. Under it: Turki Fayez, AI &amp; Technology Advocate. It leads to turkifayez.com.">
+    <img src="assets/palm-wide-day-en.svg" width="100%" alt="A palm. Each of its fronds ends at a name: ARJAH, This Palm, How I Build, My Tools, AI, Automation, Say Hi. Under it: Turki Fayez, Where Business Meets AI. It leads to turkifayez.com.">
   </picture>
 </a>
 
